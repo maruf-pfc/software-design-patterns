@@ -1,0 +1,67 @@
+{
+  "Java Main Class": {
+    "prefix": "javamain",
+    "body": [
+      "public class ${1:ClassName} {",
+      "\tpublic static void main(String[] args) {",
+      "\t\t$0",
+      "\t}",
+      "}"
+    ],
+    "description": "Create a Java class with a main method."
+  },
+  "Java Class": {
+    "prefix": "javaclass",
+    "body": ["public class ${1:ClassName} {", "\t$0", "}"],
+    "description": "Create a new Java class."
+  },
+  "Java Interface": {
+    "prefix": "javainterface",
+    "body": ["public interface ${1:InterfaceName} {", "\t$0", "}"],
+    "description": "Create a new Java interface."
+  },
+  "Constructor": {
+    "prefix": "ctor",
+    "body": ["public ${TM_FILENAME_BASE}() {", "\t$0", "}"],
+    "description": "Create a constructor for the current class."
+  },
+  "Getter and Setter": {
+    "prefix": "getset",
+    "body": [
+      "private ${1:type} ${2:name};",
+      "",
+      "public ${1:type} get${3:Name}() {",
+      "\treturn this.${2:name};",
+      "}",
+      "",
+      "public void set${3:Name}(${1:type} ${2:name}) {",
+      "\tthis.${2:name} = ${2:name};",
+      "}"
+    ],
+    "description": "Create a private field with a public getter and setter."
+  },
+  "Public Method": {
+    "prefix": "pubm",
+    "body": [
+      "public ${1:void} ${2:methodName}(${3:parameters}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a public method."
+  },
+  "Try-Catch Block": {
+    "prefix": "try",
+    "body": ["try {", "\t$1", "} catch (Exception e) {", "\t$0", "}"],
+    "description": "Create a try-catch block."
+  },
+  "For-Each Loop": {
+    "prefix": "foreach",
+    "body": ["for (${1:Type} ${2:item} : ${3:collection}) {", "\t$0", "}"],
+    "description": "Create a for-each loop."
+  },
+  "System.out.println": {
+    "prefix": "sout",
+    "body": ["System.out.println($1);"],
+    "description": "Prints a string to the console."
+  }
+}

@@ -25,19 +25,12 @@
   },
   "Constructor": {
     "prefix": "ctor",
-    "body": [
-      "public ${TM_FILENAME_BASE}()",
-      "{",
-      "\t$0",
-      "}"
-    ],
+    "body": ["public ${TM_FILENAME_BASE}()", "{", "\t$0", "}"],
     "description": "Create a constructor for the current class."
   },
   "Auto-Property": {
     "prefix": "prop",
-    "body": [
-      "public ${1:type} ${2:Name} { get; set; }"
-    ],
+    "body": ["public ${1:type} ${2:Name} { get; set; }"],
     "description": "Create an auto-implemented property."
   },
   "Full Property": {
@@ -64,33 +57,17 @@
   },
   "Try-Catch Block": {
     "prefix": "try",
-    "body": [
-      "try",
-      "{",
-      "\t$1",
-      "}",
-      "catch (Exception ex)",
-      "{",
-      "\t$0",
-      "}"
-    ],
+    "body": ["try", "{", "\t$1", "}", "catch (Exception ex)", "{", "\t$0", "}"],
     "description": "Create a try-catch block."
   },
   "Foreach Loop": {
     "prefix": "foreach",
-    "body": [
-      "foreach (var ${1:item} in ${2:collection})",
-      "{",
-      "\t$0",
-      "}"
-    ],
+    "body": ["foreach (var ${1:item} in ${2:collection})", "{", "\t$0", "}"],
     "description": "Create a foreach loop."
   },
   "Console.WriteLine": {
     "prefix": "cw",
-    "body": [
-      "Console.WriteLine($1);"
-    ],
+    "body": ["Console.WriteLine($1);"],
     "description": "Create a Console.WriteLine statement."
   }
 }

@@ -6,7 +6,7 @@ public static class EncapsulationExample
 {
   public static void Run()
   {
-    // BadEmailService
+    // BadBankAccount
     // BadBankAccount badBankAccount = new BadBankAccount();
     // badBankAccount.balance = 100;
     // System.Console.WriteLine(badBankAccount.balance);
