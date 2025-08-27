@@ -1,0 +1,96 @@
+{
+  "C# Class": {
+    "prefix": "csharpclass",
+    "body": [
+      "namespace ${1:YourNamespace};",
+      "",
+      "public class ${2:ClassName}",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a new C# class with a namespace."
+  },
+  "C# Interface": {
+    "prefix": "csharpinterface",
+    "body": [
+      "namespace ${1:YourNamespace};",
+      "",
+      "public interface I${2:InterfaceName}",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a new C# interface with a namespace."
+  },
+  "Constructor": {
+    "prefix": "ctor",
+    "body": [
+      "public ${TM_FILENAME_BASE}()",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a constructor for the current class."
+  },
+  "Auto-Property": {
+    "prefix": "prop",
+    "body": [
+      "public ${1:type} ${2:Name} { get; set; }"
+    ],
+    "description": "Create an auto-implemented property."
+  },
+  "Full Property": {
+    "prefix": "propfull",
+    "body": [
+      "private ${1:type} _${2:name};",
+      "public ${1:type} ${3:Name}",
+      "{",
+      "\tget { return _${2:name}; }",
+      "\tset { _${2:name} = value; }",
+      "}"
+    ],
+    "description": "Create a property with a private backing field."
+  },
+  "Public Method": {
+    "prefix": "pubm",
+    "body": [
+      "public ${1:void} ${2:MethodName}(${3:parameters})",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a public method."
+  },
+  "Try-Catch Block": {
+    "prefix": "try",
+    "body": [
+      "try",
+      "{",
+      "\t$1",
+      "}",
+      "catch (Exception ex)",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a try-catch block."
+  },
+  "Foreach Loop": {
+    "prefix": "foreach",
+    "body": [
+      "foreach (var ${1:item} in ${2:collection})",
+      "{",
+      "\t$0",
+      "}"
+    ],
+    "description": "Create a foreach loop."
+  },
+  "Console.WriteLine": {
+    "prefix": "cw",
+    "body": [
+      "Console.WriteLine($1);"
+    ],
+    "description": "Create a Console.WriteLine statement."
+  }
+}

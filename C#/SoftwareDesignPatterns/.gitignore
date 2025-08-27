@@ -1,0 +1,77 @@
+# .gitignore for .NET Core projects
+
+## General
+# =================================
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+publish/
+
+# IDE-specific files (Visual Studio, VS Code, Rider)
+# =================================
+.vs/
+.vscode/
+# Don't ignore launch.json, tasks.json, and extensions.json, as they can be shared
+!/.vscode/launch.json
+!/.vscode/tasks.json
+!/.vscode/extensions.json
+.idea/
+
+# Project files
+# =================================
+project.lock.json
+project.fragment.lock.json
+
+# Miscellaneous
+# =================================
+
+# Local secrets and environment configuration.
+# Add any files that contain sensitive data like connection strings or API keys.
+# For example:
+# appsettings.Development.json
+# secrets.json
+
+# NuGet packages folder
+*.nupkg
+/packages/
+
+# Test results
+*.trx
+/TestResults/
+
+# OS-generated files
+# =================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Log files
+# =================================
+*.log
